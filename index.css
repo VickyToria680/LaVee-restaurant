@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Frijole&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rufina:wght@400;700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Nunito Sans", sans-serif;
+    transition: 0.5s;
+
+}
+
+
+/* navbar begins */
+#navbar{
+    background: #0f172b;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 70px;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.logo h1{
+    color: #fea116;
+    font-size: 35px;
+    font-weight: 900;
+}
+
+ul{
+    display: flex;
+    align-items: center;
+}
+
+ ul li{
+    margin-left: 25px;
+}
+
+ul li a{
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffff;
+}
+
+ul li a:hover,
+ul li.active a{
+    color: #fea116;
+    border-bottom: 2px solid #fea116;
+}
+
+ul li.book{
+    background: #fea116;
+    border: none;
+    color: #ffff;
+    padding: 8px 40px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+ul li.book:hover{
+    background-color: #e29c33;
+}
+
+ul li.book a:hover{
+    color: #F1F8FF;
+    border: none;
+}
+/* navbar ends */
+
+
+
+/* home begins */
+#home{
+    max-width: 100%;
+    min-height: 100vh;
+    background-image: url(food-photography-background-iyvy1e8yztvry3g8.webp);
+    background-repeat: none;
+    object-fit: contain;
+}
+
+.home-section1{
+    max-width: 100%;
+    height: 100vh;
+    background-color: rgba(15, 23, 43, 0.95);
+    padding: 0 100px 200px 100px;
+    display: flex;
+    position: relative;   
+}
+
+.home-section1 h1{
+    margin-top: 230px;
+    font-size: 60px;
+    font-weight: 900;
+    color: #F1F8FF;
+    margin-bottom: 25px;
+    line-height: 1;
+}
+
+.home-section1 p{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 2;
+    color: #F1F8FF;
+    margin-bottom: 50px;
+}
+
+.home-section1 button{
+    background: #fea116;
+    border: none;
+    color: #F1F8FF;
+    padding: 15px 50px;
+    border-radius: 3px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.home-section1 button:hover{
+    background-color: #e29c33;
+    transform: scale(1.1);
+}
+
+.home-section1 .image-container{
+    position: relative;
+    border-radius: 50%;
+    background-color: transparent;
+    object-fit: cover;
+    width: 43vw;
+    height: 43vw;
+    justify-content: center;
+    margin: 150px 0 0 30px ;
+    animation: spin 60s linear infinite;
+}
+
+@keyframes spin{
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+.home-section1 .image-container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+}
+
+
+
+.home-section2{
+    max-width: 100%;
+    min-height: 100vh;
+    background-color: #F1F8FF;
+    display: flex;
+    padding: 0px 50px;
+}
+
+.home-section2 .box{
+    margin-top: 100px;
+    margin-left: 30px;
+    padding: 30px 25px ;
+    height: 200px;
+    width: 350px;
+    background-color: #fff;
+    color: #0f172b;
+    border-radius: 2px;
+    animation-delay: .2s;
+    animation-name: ;
+}
+
+.home-section2 .box .fa-solid{
+    color: #fea116;
+    font-size: 45px;
+    font-weight: 600;
+}
+
+.home-section2 .box h4{
+    font-size: 20px;
+    font-weight: 800;
+    margin: 20px 0;
+}
+
+.home-section2 .box P{
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.home-section2 .box:hover{
+    background-color: #fea116;
+    color: #F1F8FF !important;
+    transform: scale(1.1);
+    box-shadow: 2px 2px 2px #0f172b;
+}
+
